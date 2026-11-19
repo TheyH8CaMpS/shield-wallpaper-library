@@ -28,3 +28,25 @@ Edit `overflight.json` and append a record with `location`, `title`, `author` an
 - Image URLs belong to the original hosts and could change. A request for 3840 × 2160 pixels is not a guarantee that the original contains native 4K detail.
 - This repository does not contain photography binaries, secrets, app code, or files from the user's other projects.
 - For a fully offline option, download and keep selected original full-resolution JPG files in a Shield folder, then use Projectivy's built-in user-defined folder wallpaper mode.
+
+## Team photo credits (added 2026-11-19)
+
+From Wikimedia Commons, chosen by the owner for Ravine's game-day wallpapers. Each is used under the license shown; follow the link for the source and license terms.
+
+| Team | Title | Photographer · license | Source |
+|---|---|---|---|
+| Dodgers | Fernando, 1986 | Marsha Traeger, Los Angeles Times · CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Fernando_Valenzuela_pitching,_1986.jpg) |
+| Dodgers | World Series at the Coliseum, 1959 | ievenlostmycat · CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:LA_Coliseum_1959_World_Series.jpg) |
+| Dodgers | Top deck at night | DukeOfDelTaco · CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Dodger_Stadium_from_Top_Deck_night_2021-06-28.jpg) |
+| Dodgers | NLCS fireworks, 2016 | Arturo Pardavila III · CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Photo_of_the_Day_Project,_Oct._18,_2016-_Fireworks_go_off_as_the_American_flag_is_unfurled_prior_to_Game_3_of_the_NLCS_at_Dodger_Stadium._(30343562521).jpg) |
+| Dodgers | Evening at the Ravine | Sharon Mollerus · CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Evening_at_Dodger_Stadium_(3669995987).jpg) |
+| Lakers | Magic at the rally, 1980 | Jayne Kamin, Los Angeles Times · CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Magic_Johnson_at_Lakers_NBA_championship_rally.jpg) |
+| Lakers | Championship parade, 1982 | Rick Meyer, Los Angeles Times · CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Los_Angeles_Lakers_1982_NBA_Championship_parade.jpg) |
+| Lakers | The Forum, 1984 | Rick Meyer, Los Angeles Times · CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Forum_and_Hollywood_Park.jpg) |
+| Lakers | City Hall for Kobe, 2020 | Office of Los Angeles Mayor · Public domain | [Commons](https://commons.wikimedia.org/wiki/File:LA_City_Hall_in_purple_and_gold_for_Kobe_Bryant_(1).jpg) |
+| Lakers | Championship parade, 2010 | David Bailey · CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:2010_Lakers_parade.jpg) |
+| Lakers | Kobe, 2008 | Stephanie Young Merzel · CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kobe_Bryant_2008.jpg) |
+| Raiders | L.A. Coliseum, 1987 | Thomas Kelsey, Los Angeles Times · CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Aerial_view_of_Los_Angeles_Memorial_Coliseum,_1987.jpg) |
+| Raiders | Allegiant, Super Bowl LVIII | U.S. Customs and Border Protection · Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Allegiant_Stadium_Street_View_on_Super_Bowl_LVIII.jpg) |
+| Raiders | Oakland Coliseum | BrokenSphere · CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Oakland_Coliseum_field_from_Mt._Davis.JPG) |
+| Raiders | Battle of the Bay, 2008 | John Martinez Pavliga · CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Raiders_vs._Niners.jpg) |
