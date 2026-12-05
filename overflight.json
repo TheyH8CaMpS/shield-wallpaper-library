@@ -3,210 +3,427 @@
     "location": "Moody green",
     "title": "Fog in the green valley",
     "author": "V2osk",
-    "url_img": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90"
+    "url_img": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90",
+    "id": "foggy-valley",
+    "mood": "moody-green",
+    "season": "any",
+    "time": "any",
+    "added": "2026-10-27"
   },
   {
     "location": "Moody green",
     "title": "Shadowed evergreens",
     "author": "Sebastian Unrau",
-    "url_img": "https://images.unsplash.com/photo-1448375240586-882707db888b?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90"
+    "url_img": "https://images.unsplash.com/photo-1448375240586-882707db888b?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90",
+    "id": "shadowed-evergreens",
+    "mood": "moody-green",
+    "season": "any",
+    "time": "any",
+    "added": "2026-10-27"
   },
   {
     "location": "Moody green",
     "title": "Into the forest",
     "author": "Luca Bravo",
-    "url_img": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90"
+    "url_img": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90",
+    "id": "into-the-forest",
+    "mood": "moody-green",
+    "season": "any",
+    "time": "any",
+    "added": "2026-10-27"
   },
   {
     "location": "Moody green",
     "title": "The forest floor",
     "author": "Lukasz Szmigiel",
-    "url_img": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90"
+    "url_img": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90",
+    "id": "forest-floor",
+    "mood": "moody-green",
+    "season": "any",
+    "time": "any",
+    "added": "2026-10-27"
   },
   {
     "location": "Moody green",
     "title": "Oregon woodland mist",
     "author": "Britt Fowler",
-    "url_img": "https://images.unsplash.com/photo-1651535222935-3c338f924110?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90"
+    "url_img": "https://images.unsplash.com/photo-1651535222935-3c338f924110?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90",
+    "id": "woodland-mist",
+    "mood": "moody-green",
+    "season": "any",
+    "time": "any",
+    "added": "2026-10-27"
   },
   {
     "location": "Moody green",
     "title": "Giant Forest, Sequoia",
     "author": "Daniel G. Rego",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Sequoia_Trees_at_Sequoia_National_Park.jpg/3840px-Sequoia_Trees_at_Sequoia_National_Park.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Sequoia_Trees_at_Sequoia_National_Park.jpg/3840px-Sequoia_Trees_at_Sequoia_National_Park.jpg",
+    "id": "giant-forest",
+    "mood": "moody-green",
+    "season": "any",
+    "time": "any",
+    "added": "2026-10-28"
   },
   {
     "location": "Vibrant green",
     "title": "Alpine sunset",
     "author": "Daniel J. Schwarz",
-    "url_img": "https://images.unsplash.com/photo-1511497584788-876760111969?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90"
+    "url_img": "https://images.unsplash.com/photo-1511497584788-876760111969?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90",
+    "id": "alpine-sunset",
+    "mood": "vibrant-green",
+    "season": "any",
+    "time": "any",
+    "added": "2026-10-27"
   },
   {
     "location": "Vibrant green",
     "title": "Light breaking through",
     "author": "Unsplash contributor (verify source page)",
-    "url_img": "https://images.unsplash.com/photo-1717828243257-a73766c608b7?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90"
+    "url_img": "https://images.unsplash.com/photo-1717828243257-a73766c608b7?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90",
+    "id": "light-through-trees",
+    "mood": "vibrant-green",
+    "season": "any",
+    "time": "any",
+    "added": "2026-10-27"
   },
   {
     "location": "Vibrant green",
     "title": "Emerald understory",
     "author": "Unsplash contributor (verify source page)",
-    "url_img": "https://images.unsplash.com/photo-1730774323837-2d9d5525a4c9?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90"
+    "url_img": "https://images.unsplash.com/photo-1730774323837-2d9d5525a4c9?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90",
+    "id": "emerald-understory",
+    "mood": "vibrant-green",
+    "season": "any",
+    "time": "any",
+    "added": "2026-10-27"
   },
   {
     "location": "Landscape",
     "title": "Quiet lakeside",
     "author": "Luca Bravo",
-    "url_img": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90"
+    "url_img": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90",
+    "id": "quiet-lakeside",
+    "mood": "landscape",
+    "season": "any",
+    "time": "any",
+    "added": "2026-10-27"
   },
   {
     "location": "Landscape",
     "title": "Deep green reflections",
     "author": "clement fusil",
-    "url_img": "https://images.unsplash.com/photo-1546587348-d12660c30c50?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90"
+    "url_img": "https://images.unsplash.com/photo-1546587348-d12660c30c50?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90",
+    "id": "green-reflections",
+    "mood": "landscape",
+    "season": "any",
+    "time": "any",
+    "added": "2026-10-27"
   },
   {
     "location": "Landscape",
     "title": "Mountains under stars",
     "author": "Benjamin Voros",
-    "url_img": "https://images.unsplash.com/photo-1519681393784-d120267933ba?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90"
+    "url_img": "https://images.unsplash.com/photo-1519681393784-d120267933ba?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90",
+    "id": "mountains-under-stars",
+    "mood": "landscape",
+    "season": "any",
+    "time": "night",
+    "added": "2026-10-27"
   },
   {
     "location": "Landscape",
     "title": "Blue-black ocean",
     "author": "Matt Hardy",
-    "url_img": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90"
+    "url_img": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90",
+    "id": "blue-black-ocean",
+    "mood": "landscape",
+    "season": "any",
+    "time": "any",
+    "added": "2026-10-27"
   },
   {
     "location": "LA culture",
     "title": "City lights from the hills",
     "author": "Hannes Flo",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Los_angeles_at_night_ii_-_Flickr_-_hannes-flo.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Los_angeles_at_night_ii_-_Flickr_-_hannes-flo.jpg",
+    "id": "hillside-city-lights",
+    "mood": "la-culture",
+    "season": "any",
+    "time": "night",
+    "added": "2026-10-28"
   },
   {
     "location": "Dodgers",
     "title": "The Ravine at night",
     "author": "Sammythecat7",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Dodger_Stadium_-_September_11%2C_2024.jpg/3840px-Dodger_Stadium_-_September_11%2C_2024.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Dodger_Stadium_-_September_11%2C_2024.jpg/3840px-Dodger_Stadium_-_September_11%2C_2024.jpg",
+    "id": "ravine-at-night",
+    "mood": "team",
+    "season": "any",
+    "time": "night",
+    "team": "dodgers",
+    "moment": "any",
+    "added": "2026-10-27"
   },
   {
     "location": "Dodgers",
     "title": "October in Los Angeles",
     "author": "Spanneraol",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/2024NLCS.jpg/3840px-2024NLCS.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/2024NLCS.jpg/3840px-2024NLCS.jpg",
+    "id": "october-baseball",
+    "mood": "team",
+    "season": "fall",
+    "time": "any",
+    "team": "dodgers",
+    "moment": "any",
+    "added": "2026-10-27"
   },
   {
     "location": "Dodgers",
     "title": "Chavez Ravine at dusk",
     "author": "Cody Williams",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Dodger_Stadium_and_DTLA.jpg/3840px-Dodger_Stadium_and_DTLA.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Dodger_Stadium_and_DTLA.jpg/3840px-Dodger_Stadium_and_DTLA.jpg",
+    "id": "ravine-at-dusk",
+    "mood": "team",
+    "season": "any",
+    "time": "any",
+    "team": "dodgers",
+    "moment": "any",
+    "added": "2026-10-28"
   },
   {
     "location": "Dodgers",
     "title": "Fernando, 1986",
     "author": "Marsha Traeger, Los Angeles Times · CC BY 4.0",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Fernando_Valenzuela_pitching%2C_1986.jpg/3840px-Fernando_Valenzuela_pitching%2C_1986.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Fernando_Valenzuela_pitching%2C_1986.jpg/3840px-Fernando_Valenzuela_pitching%2C_1986.jpg",
+    "id": "dodgers-1986",
+    "mood": "team",
+    "season": "any",
+    "time": "any",
+    "team": "dodgers",
+    "moment": "any",
+    "added": "2026-11-19"
   },
   {
     "location": "Dodgers",
     "title": "World Series at the Coliseum, 1959",
     "author": "ievenlostmycat · CC BY 2.0",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/LA_Coliseum_1959_World_Series.jpg/1920px-LA_Coliseum_1959_World_Series.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/LA_Coliseum_1959_World_Series.jpg/1920px-LA_Coliseum_1959_World_Series.jpg",
+    "id": "coliseum-series-1959",
+    "mood": "team",
+    "season": "any",
+    "time": "any",
+    "team": "dodgers",
+    "moment": "any",
+    "added": "2026-11-19"
   },
   {
     "location": "Dodgers",
     "title": "Top deck at night",
     "author": "DukeOfDelTaco · CC BY-SA 4.0",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Dodger_Stadium_from_Top_Deck_night_2021-06-28.jpg/3840px-Dodger_Stadium_from_Top_Deck_night_2021-06-28.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Dodger_Stadium_from_Top_Deck_night_2021-06-28.jpg/3840px-Dodger_Stadium_from_Top_Deck_night_2021-06-28.jpg",
+    "id": "top-deck-at-night",
+    "mood": "team",
+    "season": "any",
+    "time": "night",
+    "team": "dodgers",
+    "moment": "any",
+    "added": "2026-11-19"
   },
   {
     "location": "Dodgers",
     "title": "NLCS fireworks, 2016",
     "author": "Arturo Pardavila III · CC BY 2.0",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Photo_of_the_Day_Project%2C_Oct._18%2C_2016-_Fireworks_go_off_as_the_American_flag_is_unfurled_prior_to_Game_3_of_the_NLCS_at_Dodger_Stadium._%2830343562521%29.jpg/3840px-Photo_of_the_Day_Project%2C_Oct._18%2C_2016-_Fireworks_go_off_as_the_American_flag_is_unfurled_prior_to_Game_3_of_the_NLCS_at_Dodger_Stadium._%2830343562521%29.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Photo_of_the_Day_Project%2C_Oct._18%2C_2016-_Fireworks_go_off_as_the_American_flag_is_unfurled_prior_to_Game_3_of_the_NLCS_at_Dodger_Stadium._%2830343562521%29.jpg/3840px-Photo_of_the_Day_Project%2C_Oct._18%2C_2016-_Fireworks_go_off_as_the_American_flag_is_unfurled_prior_to_Game_3_of_the_NLCS_at_Dodger_Stadium._%2830343562521%29.jpg",
+    "id": "playoff-fireworks",
+    "mood": "team",
+    "season": "fall",
+    "time": "night",
+    "team": "dodgers",
+    "moment": "any",
+    "added": "2026-11-19"
   },
   {
     "location": "Dodgers",
     "title": "Evening at the Ravine",
     "author": "Sharon Mollerus · CC BY 2.0",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Evening_at_Dodger_Stadium_%283669995987%29.jpg/1920px-Evening_at_Dodger_Stadium_%283669995987%29.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Evening_at_Dodger_Stadium_%283669995987%29.jpg/1920px-Evening_at_Dodger_Stadium_%283669995987%29.jpg",
+    "id": "evening-at-the-ravine",
+    "mood": "team",
+    "season": "any",
+    "time": "any",
+    "team": "dodgers",
+    "moment": "any",
+    "added": "2026-11-19"
   },
   {
     "location": "Lakers",
     "title": "Purple and gold night",
     "author": "Elmar78",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Staples-Center-at-night.jpeg/3840px-Staples-Center-at-night.jpeg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Staples-Center-at-night.jpeg/3840px-Staples-Center-at-night.jpeg",
+    "id": "purple-and-gold-night",
+    "mood": "team",
+    "season": "any",
+    "time": "night",
+    "team": "lakers",
+    "moment": "any",
+    "added": "2026-10-28"
   },
   {
     "location": "Lakers",
     "title": "Magic at the rally, 1980",
     "author": "Jayne Kamin, Los Angeles Times · CC BY 4.0",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Magic_Johnson_at_Lakers_NBA_championship_rally.jpg/3840px-Magic_Johnson_at_Lakers_NBA_championship_rally.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Magic_Johnson_at_Lakers_NBA_championship_rally.jpg/3840px-Magic_Johnson_at_Lakers_NBA_championship_rally.jpg",
+    "id": "lakers-rally-1980",
+    "mood": "team",
+    "season": "any",
+    "time": "day",
+    "team": "lakers",
+    "moment": "any",
+    "added": "2026-11-19"
   },
   {
     "location": "Lakers",
     "title": "Championship parade, 1982",
     "author": "Rick Meyer, Los Angeles Times · CC BY 4.0",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Los_Angeles_Lakers_1982_NBA_Championship_parade.jpg/3840px-Los_Angeles_Lakers_1982_NBA_Championship_parade.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Los_Angeles_Lakers_1982_NBA_Championship_parade.jpg/3840px-Los_Angeles_Lakers_1982_NBA_Championship_parade.jpg",
+    "id": "championship-parade-1982",
+    "mood": "team",
+    "season": "any",
+    "time": "day",
+    "team": "lakers",
+    "moment": "any",
+    "added": "2026-11-19"
   },
   {
     "location": "Lakers",
     "title": "The Forum, 1984",
     "author": "Rick Meyer, Los Angeles Times · CC BY 4.0",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Aerial_view_of_the_Forum_and_Hollywood_Park.jpg/3840px-Aerial_view_of_the_Forum_and_Hollywood_Park.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Aerial_view_of_the_Forum_and_Hollywood_Park.jpg/3840px-Aerial_view_of_the_Forum_and_Hollywood_Park.jpg",
+    "id": "forum-1984",
+    "mood": "team",
+    "season": "any",
+    "time": "any",
+    "team": "lakers",
+    "moment": "any",
+    "added": "2026-11-19"
   },
   {
     "location": "Lakers",
     "title": "City Hall for Kobe, 2020",
     "author": "Office of Los Angeles Mayor · Public domain",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/LA_City_Hall_in_purple_and_gold_for_Kobe_Bryant_%281%29.jpg/3840px-LA_City_Hall_in_purple_and_gold_for_Kobe_Bryant_%281%29.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/LA_City_Hall_in_purple_and_gold_for_Kobe_Bryant_%281%29.jpg/3840px-LA_City_Hall_in_purple_and_gold_for_Kobe_Bryant_%281%29.jpg",
+    "id": "city-hall-tribute",
+    "mood": "team",
+    "season": "any",
+    "time": "night",
+    "team": "lakers",
+    "moment": "any",
+    "added": "2026-11-19"
   },
   {
     "location": "Lakers",
     "title": "Championship parade, 2010",
     "author": "David Bailey · CC BY 2.0",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/2010_Lakers_parade.jpg/1920px-2010_Lakers_parade.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/2010_Lakers_parade.jpg/1920px-2010_Lakers_parade.jpg",
+    "id": "championship-parade-2010",
+    "mood": "team",
+    "season": "any",
+    "time": "day",
+    "team": "lakers",
+    "moment": "any",
+    "added": "2026-11-19"
   },
   {
     "location": "Lakers",
     "title": "Kobe, 2008",
     "author": "Stephanie Young Merzel · CC BY 2.0",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Kobe_Bryant_2008.jpg/1920px-Kobe_Bryant_2008.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Kobe_Bryant_2008.jpg/1920px-Kobe_Bryant_2008.jpg",
+    "id": "lakers-2008",
+    "mood": "team",
+    "season": "any",
+    "time": "any",
+    "team": "lakers",
+    "moment": "any",
+    "added": "2026-11-19"
   },
   {
     "location": "Raiders",
     "title": "Silver and black: Maxx Crosby",
     "author": "All-Pro Reels",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Maxx_Crosby_Las_Vegas_Raiders_2021.jpg/3840px-Maxx_Crosby_Las_Vegas_Raiders_2021.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Maxx_Crosby_Las_Vegas_Raiders_2021.jpg/3840px-Maxx_Crosby_Las_Vegas_Raiders_2021.jpg",
+    "id": "silver-and-black",
+    "mood": "team",
+    "season": "any",
+    "time": "any",
+    "team": "raiders",
+    "moment": "any",
+    "added": "2026-10-27"
   },
   {
     "location": "Raiders",
     "title": "Allegiant Stadium after dark",
     "author": "Ken Lund",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Allegiant_Stadium%2C_Las_Vegas%2C_Nevada_%2852258484672%29.jpg/3840px-Allegiant_Stadium%2C_Las_Vegas%2C_Nevada_%2852258484672%29.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Allegiant_Stadium%2C_Las_Vegas%2C_Nevada_%2852258484672%29.jpg/3840px-Allegiant_Stadium%2C_Las_Vegas%2C_Nevada_%2852258484672%29.jpg",
+    "id": "allegiant-after-dark",
+    "mood": "team",
+    "season": "any",
+    "time": "night",
+    "team": "raiders",
+    "moment": "any",
+    "added": "2026-10-28"
   },
   {
     "location": "Raiders",
     "title": "L.A. Coliseum, 1987",
     "author": "Thomas Kelsey, Los Angeles Times · CC BY 4.0",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Aerial_view_of_Los_Angeles_Memorial_Coliseum%2C_1987.jpg/3840px-Aerial_view_of_Los_Angeles_Memorial_Coliseum%2C_1987.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Aerial_view_of_Los_Angeles_Memorial_Coliseum%2C_1987.jpg/3840px-Aerial_view_of_Los_Angeles_Memorial_Coliseum%2C_1987.jpg",
+    "id": "football-coliseum-1987",
+    "mood": "team",
+    "season": "any",
+    "time": "any",
+    "team": "raiders",
+    "moment": "any",
+    "added": "2026-11-19"
   },
   {
     "location": "Raiders",
     "title": "Allegiant, Super Bowl LVIII",
     "author": "U.S. Customs and Border Protection · Public domain",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Allegiant_Stadium_Street_View_on_Super_Bowl_LVIII.jpg/3840px-Allegiant_Stadium_Street_View_on_Super_Bowl_LVIII.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Allegiant_Stadium_Street_View_on_Super_Bowl_LVIII.jpg/3840px-Allegiant_Stadium_Street_View_on_Super_Bowl_LVIII.jpg",
+    "id": "allegiant-super-bowl",
+    "mood": "team",
+    "season": "any",
+    "time": "any",
+    "team": "raiders",
+    "moment": "any",
+    "added": "2026-11-19"
   },
   {
     "location": "Raiders",
     "title": "Oakland Coliseum",
     "author": "BrokenSphere · CC BY-SA 3.0",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Oakland_Coliseum_field_from_Mt._Davis.JPG/1920px-Oakland_Coliseum_field_from_Mt._Davis.JPG"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Oakland_Coliseum_field_from_Mt._Davis.JPG/1920px-Oakland_Coliseum_field_from_Mt._Davis.JPG",
+    "id": "oakland-coliseum",
+    "mood": "team",
+    "season": "any",
+    "time": "any",
+    "team": "raiders",
+    "moment": "any",
+    "added": "2026-11-19"
   },
   {
     "location": "Raiders",
     "title": "Battle of the Bay, 2008",
     "author": "John Martinez Pavliga · CC BY 2.0",
-    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Raiders_vs._Niners.jpg/1920px-Raiders_vs._Niners.jpg"
+    "url_img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Raiders_vs._Niners.jpg/1920px-Raiders_vs._Niners.jpg",
+    "id": "battle-of-the-bay",
+    "mood": "team",
+    "season": "any",
+    "time": "any",
+    "team": "raiders",
+    "moment": "any",
+    "added": "2026-11-19"
   }
 ]
