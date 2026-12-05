@@ -1,6 +1,6 @@
 # Shield Wallpaper Library
 
-A 20-image photographic collection for Projectivy Premium + Overflight on NVIDIA Shield TV: dark and vibrant green nature, Los Angeles, Dodgers, Raiders and Lakers.
+A 35-image photographic collection for Projectivy Premium + Overflight on NVIDIA Shield TV: dark and vibrant green nature, Los Angeles, Dodgers, Raiders and Lakers.
 
 ## Current status
 
@@ -16,11 +16,39 @@ The `overflight.json` feed is committed. No other repository should be altered. 
 
 ## Maintain the collection
 
-Edit `overflight.json` and append a record with `location`, `title`, `author` and `url_img`. Commit to `main`; the feed URL stays unchanged. Example:
+Keep `overflight.json` as a plain JSON array with one object per photo. Projectivy and Overflight use the four original fields. Ravine can use the tags to choose photos for Home. Include the tags on new photos and open a pull request to check the feed.
+
+| Field | Meaning and allowed values |
+| --- | --- |
+| `location` | The existing nonempty display group, such as `Landscape` or `Dodgers`. |
+| `title` | A nonempty display title. |
+| `author` | A nonempty public photo credit. |
+| `url_img` | An absolute HTTPS image link. |
+| `id` | A unique, stable slug made of lowercase letters, digits and single hyphens between words. Keep it when editing the title or image link. |
+| `mood` | `moody-green`, `vibrant-green`, `landscape`, `la-culture` or `team`. |
+| `season` | Use `any` for year-round rotation, one of `winter`, `spring`, `summer`, `fall`, or an array of distinct seasons such as `["spring", "summer"]`. These are display seasons. |
+| `time` | `any`, `day` or `night`, indicating when to show the photo. |
+| `team` | Team photos only. Use `dodgers`, `lakers` or `raiders`. Omit on everyday photos. |
+| `moment` | Required with `team`. Use `any`, `pregame`, `game` or `win`. Omit on everyday photos. |
+| `added` | The calendar date the photo first appeared in the feed, in `YYYY-MM-DD` format. Keep it when editing an existing photo. |
+
+For example, an everyday photo can appear in two seasons.
 
 ```json
-{"location":"Nature","title":"Forest","author":"Photographer","url_img":"https://example.com/forest.jpg"}
+{
+  "location": "Landscape",
+  "title": "Forest",
+  "author": "Photographer",
+  "url_img": "https://example.org/forest.jpg",
+  "id": "forest",
+  "mood": "landscape",
+  "season": ["spring", "summer"],
+  "time": "day",
+  "added": "2026-10-27"
+}
 ```
+
+Run `python3 scripts/check_feed.py` to validate the feed locally. Pass a file path to check a draft feed. Run `python3 -m unittest discover -s tests -v` for the validator tests. Both checks run on pull requests using only local JSON.
 
 ## Caveats
 
