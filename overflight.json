@@ -6,8 +6,8 @@
     "url_img": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90",
     "id": "foggy-valley",
     "mood": "moody-green",
-    "season": ["spring", "fall"],
-    "time": "day",
+    "season": "any",
+    "time": "any",
     "added": "2026-10-27"
   },
   {
@@ -29,7 +29,7 @@
     "id": "into-the-forest",
     "mood": "moody-green",
     "season": "any",
-    "time": "day",
+    "time": "any",
     "added": "2026-10-27"
   },
   {
@@ -40,7 +40,7 @@
     "id": "forest-floor",
     "mood": "moody-green",
     "season": "any",
-    "time": "day",
+    "time": "any",
     "added": "2026-10-27"
   },
   {
@@ -50,8 +50,8 @@
     "url_img": "https://images.unsplash.com/photo-1651535222935-3c338f924110?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90",
     "id": "woodland-mist",
     "mood": "moody-green",
-    "season": ["spring", "fall"],
-    "time": "day",
+    "season": "any",
+    "time": "any",
     "added": "2026-10-27"
   },
   {
@@ -62,7 +62,7 @@
     "id": "giant-forest",
     "mood": "moody-green",
     "season": "any",
-    "time": "day",
+    "time": "any",
     "added": "2026-10-28"
   },
   {
@@ -84,7 +84,7 @@
     "id": "light-through-trees",
     "mood": "vibrant-green",
     "season": "any",
-    "time": "day",
+    "time": "any",
     "added": "2026-10-27"
   },
   {
@@ -94,8 +94,8 @@
     "url_img": "https://images.unsplash.com/photo-1730774323837-2d9d5525a4c9?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90",
     "id": "emerald-understory",
     "mood": "vibrant-green",
-    "season": ["spring", "summer"],
-    "time": "day",
+    "season": "any",
+    "time": "any",
     "added": "2026-10-27"
   },
   {
@@ -116,8 +116,8 @@
     "url_img": "https://images.unsplash.com/photo-1546587348-d12660c30c50?fm=jpg&fit=crop&crop=entropy&w=3840&h=2160&q=90",
     "id": "green-reflections",
     "mood": "landscape",
-    "season": ["spring", "summer"],
-    "time": "day",
+    "season": "any",
+    "time": "any",
     "added": "2026-10-27"
   },
   {
