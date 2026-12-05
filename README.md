@@ -1,6 +1,6 @@
 # Shield Wallpaper Library
 
-A 35-image photographic collection for Projectivy Premium + Overflight on NVIDIA Shield TV: dark and vibrant green nature, Los Angeles, Dodgers, Raiders and Lakers.
+A 55-image photographic collection for Projectivy Premium + Overflight on NVIDIA Shield TV, with 34 everyday photos and 21 team photos for the Dodgers, Raiders and Lakers.
 
 ## Current status
 
@@ -25,7 +25,7 @@ Keep `overflight.json` as a plain JSON array with one object per photo. Projecti
 | `author` | A nonempty public photo credit. |
 | `url_img` | An absolute HTTPS image link. |
 | `id` | A unique, stable slug made of lowercase letters, digits and single hyphens between words. Keep it when editing the title or image link. |
-| `mood` | `moody-green`, `vibrant-green`, `landscape`, `la-culture` or `team`. |
+| `mood` | `moody-green`, `vibrant-green`, `landscape`, `la-culture`, `team`, `warm-earth`, `winter`, `desert` or `blue`. |
 | `season` | Use `any` for year-round rotation, one of `winter`, `spring`, `summer`, `fall`, or an array of distinct seasons such as `["spring", "summer"]`. These are display seasons. |
 | `time` | `any`, `day` or `night`, indicating when to show the photo. |
 | `team` | Team photos only. Use `dodgers`, `lakers` or `raiders`. Omit on everyday photos. |
@@ -78,3 +78,28 @@ From Wikimedia Commons, chosen by the owner for Ravine's game-day wallpapers. Ea
 | Raiders | Allegiant, Super Bowl LVIII | U.S. Customs and Border Protection · Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Allegiant_Stadium_Street_View_on_Super_Bowl_LVIII.jpg) |
 | Raiders | Oakland Coliseum | BrokenSphere · CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Oakland_Coliseum_field_from_Mt._Davis.JPG) |
 | Raiders | Battle of the Bay, 2008 | John Martinez Pavliga · CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Raiders_vs._Niners.jpg) |
+
+## Everyday photo credits (added 2026-12-05)
+
+| Title | Photographer | License | Source |
+| --- | --- | --- | --- |
+| Laurel trees in the fog, Madeira | Dietmar Rabich | CC BY-SA 4.0 | [Commons](<https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg>) |
+| Old laurel at Fanal | Dietmar Rabich | CC BY-SA 4.0 | [Commons](<https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1546.jpg>) |
+| Fanal forest in fog | Ximonic (Simo Räsänen) | CC BY-SA 4.0 | [Commons](<https://commons.wikimedia.org/wiki/File:Foggy_Fanal_forest_in_Seixal,_Porto_Moniz,_Madeira,_2023_May.jpg>) |
+| Sun through the bush, New Zealand | Michal Klajban | CC BY-SA 4.0 | [Commons](<https://commons.wikimedia.org/wiki/File:Sun_getting_through_fog_in_the_New_Zealand_bush,_Bryant_Range.jpg>) |
+| Beechwood at Planken Wambuis | Agnes Monkelbaan | CC BY-SA 4.0 | [Commons](<https://commons.wikimedia.org/wiki/File:Wandelen_over_de_Planken_Wambuis_vanuit_Mossel_069_A.jpg>) |
+| Forest steps on Hallasan | Basile Morin | CC BY-SA 4.0 | [Commons](<https://commons.wikimedia.org/wiki/File:Wooden_staircase_steps_in_the_forest_of_Hallasan_Park_Eorimok_Trail_at_dusk_on_Jeju_Island_in_South_Korea.jpg>) |
+| Giant sequoias from below | Tuxyso | CC BY-SA 3.0 | [Commons](<https://commons.wikimedia.org/wiki/File:Giant_sequoias_in_Sequoia_National_Park_2013.jpg>) |
+| Forested hills in fog | W.carter | CC BY-SA 4.0 | [Commons](<https://commons.wikimedia.org/wiki/File:Forested_hills_in_Lysekil_in_fog_-_B%26W.jpg>) |
+| November fog on the Uetliberg | Kuhnmi | CC BY-SA 4.0 | [Commons](<https://commons.wikimedia.org/wiki/File:Baumsilhouetten_am_Uetliberg_mit_Novembernebel_und_Sonnenstrahlen.jpg>) |
+| Trees at sunrise | Dietmar Rabich | CC BY-SA 4.0 | [Commons](<https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Umland_--_2014_--_7056.jpg>) |
+| Morning fog on Kakerdaja bog | Abrget47j | CC BY-SA 3.0 | [Commons](<https://commons.wikimedia.org/wiki/File:Hommikune_udu_Kakerdaja_rabas.jpg>) |
+| Rails through morning light | Dietmar Rabich | CC BY-SA 4.0 | [Commons](<https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_B%C3%B6rnste,_Eisenbahnlinie_Dortmund-Enschede_--_2015_--_9918.jpg>) |
+| Loch Tummel reflections | Eric Kilby | CC BY-SA 4.0 | [Commons](<https://commons.wikimedia.org/wiki/File:Foggy_Reflections_-_Loch_Tummel.jpg>) |
+| Watzmann above the fog | Jörg Braukmann | CC BY-SA 4.0 | [Commons](<https://commons.wikimedia.org/wiki/File:Watzmann_(Stangga%C3%9F).jpg>) |
+| Burabay in winter | Казбеков Нуржан Есенгельдиевич | CC BY-SA 4.0 | [Commons](<https://commons.wikimedia.org/wiki/File:Burabay_winter.jpg>) |
+| Winter forest at Techelsberg | Johann Jaritz | CC BY-SA 4.0 | [Commons](<https://commons.wikimedia.org/wiki/File:Techelsberg_Sankt_Martin_Winterwald_31012015_750.jpg>) |
+| Taganay in winter | Евгений774 | CC BY-SA 4.0 | [Commons](<https://commons.wikimedia.org/wiki/File:%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%A2%D0%B0%D0%B3%D0%B0%D0%BD%D0%B0%D0%B9.jpg>) |
+| Amargosa Opera House | Tuxyso | CC BY-SA 3.0 | [Commons](<https://commons.wikimedia.org/wiki/File:Amargosa_Opera_House_01_2013.jpg>) |
+| Mount Shasta over Lake Siskiyou | Radomianin | CC BY-SA 4.0 | [Commons](<https://commons.wikimedia.org/wiki/File:Mount_Shasta,_Lake_Siskiyou,_SW_view.jpg>) |
+| Tunnel View, Yosemite | Diliff | CC BY-SA 3.0 | [Commons](<https://commons.wikimedia.org/wiki/File:Tunnel_View,_Yosemite_Valley,_Yosemite_NP_-_Diliff.jpg>) |

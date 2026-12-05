@@ -28,6 +28,12 @@ class FeedCheckTests(unittest.TestCase):
         result = self.run_check()
         self.assertEqual(result.returncode, 0, result.stderr)
 
+    def test_everyday_moods(self):
+        for mood in ("warm-earth", "winter", "desert", "blue"):
+            with self.subTest(mood=mood):
+                result = self.check_fixture([dict(PHOTO, mood=mood)])
+                self.assertEqual(result.returncode, 0, result.stderr)
+
     def test_duplicate_id_and_unknown_mood(self):
         for feed, message in (([PHOTO, dict(PHOTO, title="Another ridge")], "duplicate id"),
                               ([dict(PHOTO, mood="ultraviolet")], "mood")):
