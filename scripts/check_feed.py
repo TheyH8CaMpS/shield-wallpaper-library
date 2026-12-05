@@ -9,7 +9,8 @@ from urllib.parse import urlsplit
 
 FEED = Path(__file__).resolve().parents[1] / "overflight.json"
 SEASONS = ("winter", "spring", "summer", "fall")
-MOODS = ("moody-green", "vibrant-green", "landscape", "la-culture", "team")
+MOODS = ("moody-green", "vibrant-green", "landscape", "la-culture", "team",
+         "warm-earth", "winter", "desert", "blue")
 
 
 def check_photo(photo, seen):
