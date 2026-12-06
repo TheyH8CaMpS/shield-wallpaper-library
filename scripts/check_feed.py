@@ -19,6 +19,8 @@ def check_photo(photo, seen):
     for key in ("location", "title", "author", "url_img", "id", "added"):
         if not isinstance(photo.get(key), str) or not photo[key].strip():
             raise ValueError(f"expected a nonempty {key}")
+    if re.search(r"verify|contributor", photo["author"], re.IGNORECASE):
+        raise ValueError("author must be the photographer's real name, not a placeholder")
 
     try:
         image = urlsplit(photo["url_img"])

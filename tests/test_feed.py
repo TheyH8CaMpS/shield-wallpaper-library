@@ -72,3 +72,15 @@ class FeedCheckTests(unittest.TestCase):
                 result = self.check_fixture(feed)
                 self.assertEqual(result.returncode, 1)
                 self.assertIn(message, result.stderr)
+
+    def test_placeholder_author_fails(self):
+        for author in ("Unsplash contributor (verify source page)", "Please verify", "Contributor"):
+            with self.subTest(author=author):
+                result = self.check_fixture([dict(PHOTO, author=author)])
+                self.assertEqual(result.returncode, 1)
+                self.assertIn("author", result.stderr)
+
+    def test_committed_feed_has_no_placeholder_author(self):
+        for photo in json.loads((ROOT / "overflight.json").read_text(encoding="utf-8")):
+            with self.subTest(id=photo.get("id")):
+                self.assertNotRegex(photo["author"].lower(), "verify|contributor")
