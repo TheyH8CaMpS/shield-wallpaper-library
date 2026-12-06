@@ -1,6 +1,6 @@
 # Shield Wallpaper Library
 
-A 55-image photographic collection for Projectivy Premium + Overflight on NVIDIA Shield TV, with 34 everyday photos and 21 team photos for the Dodgers, Raiders and Lakers.
+A 53-image photographic collection for Projectivy Premium + Overflight on NVIDIA Shield TV, with 32 everyday photos and 21 team photos for the Dodgers, Raiders and Lakers.
 
 ## Current status
 
